@@ -1,4 +1,23 @@
-# Grega Rotar
+# Hi, I'm Grega
+
+Full-stack developer from Ljubljana, Slovenia. I build AI tools, business platforms and embedded projects.
+
+I work on **Process Space**, **Time 4 Action** and **Recharge**, and study at the Faculty of Electrical Engineering, University of Ljubljana.
+
+## Projects
+
+| Project | What it does |
+|---|---|
+| [claude-pool](https://github.com/grega-rotar/claude-pool) | Runs Claude Code on the account with the most usage left |
+| [code-wrapped-maker](https://github.com/grega-rotar/code-wrapped-maker) | Turns your year with Claude Code into a 50-second video |
+| [live-presentations](https://github.com/grega-rotar/live-presentations) | Presentations everyone follows on their phone, with quizzes and polls |
+| [handball-stats](https://github.com/grega-rotar/handball-stats) | A chat that answers questions about Slovenian handball |
+| [zupnija-pirnice](https://github.com/grega-rotar/zupnija-pirnice) | Website and content editor for a parish |
+| [processspace-videos](https://github.com/process-space-com/processspace-videos) | Short films about ProcessSpace, written as code |
+
+## What I work with
+
+TypeScript · React · Next.js · Python · PostgreSQL · Docker · C++
 
 <p align="center">
   <a href="https://git.io/streak-stats">
